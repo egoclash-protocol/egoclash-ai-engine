@@ -6,7 +6,7 @@
 ### Official Protocol Specifications, Mathematical Standards (`PVSE v1.2`) & Token Facts
 
 [![Ticker](https://img.shields.io/badge/Ticker-%24EGOC-15803d?style=for-the-badge)](./WHITEPAPER.md)
-[![Whitepaper](https://img.shields.io/badge/Read-Protocol_Whitepaper_v2.1-111827?style=for-the-badge)](./WHITEPAPER.md)
+[![Whitepaper](https://img.shields.io/badge/Read-Protocol_Whitepaper_v2.2-111827?style=for-the-badge)](./WHITEPAPER.md)
 [![Network](https://img.shields.io/badge/Network-Solana-9945FF?style=for-the-badge)](https://pump.fun/coin/BrfMCtwXY7tLvgmPD2wFk55ckvFms2MVNrzu1yZBpump)
 [![Pump.fun](https://img.shields.io/badge/Pump.fun-%24EGOC_Live-10B981?style=for-the-badge)](https://pump.fun/coin/BrfMCtwXY7tLvgmPD2wFk55ckvFms2MVNrzu1yZBpump)
 [![X](https://img.shields.io/badge/X-%40EgoClash__EGOC-000000?style=for-the-badge)](https://x.com/EgoClash_EGOC)
