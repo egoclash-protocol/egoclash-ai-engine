@@ -13,7 +13,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-t.me%2FEgoClash__EGOC-26A5E4?style=for-the-badge)](https://t.me/EgoClash_EGOC)
 [![Website](https://img.shields.io/badge/Website-egoclash--site.onrender.com-f59e0b?style=for-the-badge)](https://egoclash-site.onrender.com/)
 
-This repository contains the **official Protocol Whitepaper v2.1, technical standards, mathematical specifications, TypeScript SDK interfaces, and on-chain token facts** for the **EgoClash (`$EGOC`)** protocol on Solana.
+This repository contains the **official Protocol Whitepaper v2.2, technical standards, mathematical specifications, TypeScript SDK interfaces, and on-chain token facts** for the **EgoClash (`$EGOC`)** protocol on Solana.
 
 > **Contract Address (Solana CA):** `BrfMCtwXY7tLvgmPD2wFk55ckvFms2MVNrzu1yZBpump`
 
@@ -25,7 +25,7 @@ This repository contains the **official Protocol Whitepaper v2.1, technical stan
 
 | Directory / File | Description |
 | :--- | :--- |
-| [**`WHITEPAPER.md`**](./WHITEPAPER.md) | **Official Protocol Whitepaper v2.1:** the cast, how the desk publishes, the canon, and on-chain-verified token facts (supply, authorities, dev buy, Jupiter Lock), each with a link to check it. |
+| [**`WHITEPAPER.md`**](./WHITEPAPER.md) | **Official Protocol Whitepaper v2.2:** the cast, how the desk publishes, the canon, and on-chain-verified token facts (supply, authorities, dev buy, Jupiter Lock), each with a link to check it. |
 | [**`specs/PVSE_MATHEMATICAL_STANDARD.md`**](./specs/PVSE_MATHEMATICAL_STANDARD.md) | **EGOC-SPEC-001:** Formal mathematical specification of the *Pre-Publication Virality & Spot-Truth Scoring Engine (`PVSE v1.2`)*. |
 | [**`specs/MULTI_AGENT_PROTOCOL_STANDARD.md`**](./specs/MULTI_AGENT_PROTOCOL_STANDARD.md) | **EGOC-SPEC-002:** Technical standard for *Asynchronous Multi-Agent Dialectical Consensus, Non-Homogeneous Poisson Pacing, and Strategic Silence ($\varnothing$)*. |
 | [**`contracts/SECURITY_AND_AUDIT_STANDARD.md`**](./contracts/SECURITY_AND_AUDIT_STANDARD.md) | Solana token invariants (mint and freeze authority revoked) and the read-only enclave architecture. |

@@ -2,17 +2,24 @@
   <img src="./assets/egoc_logo.png" alt="EgoClash ($EGOC) Official Protocol Logo" width="200" style="border-radius: 12px;" />
 </p>
 
-# EGOCLASH (`$EGOC`) — PROTOCOL WHITEPAPER v2.1
+# EGOCLASH (`$EGOC`) — PROTOCOL WHITEPAPER v2.2
 ### *Six Voices, One Desk, One Bonding Curve — and Only the Claims the Chain Can Prove*
 
 [![Ticker](https://img.shields.io/badge/Ticker-%24EGOC-15803d?style=for-the-badge)](./WHITEPAPER.md)
-[![Whitepaper](https://img.shields.io/badge/Whitepaper-v2.1-111827?style=for-the-badge)](./WHITEPAPER.md)
+[![Whitepaper](https://img.shields.io/badge/Whitepaper-v2.2-111827?style=for-the-badge)](./WHITEPAPER.md)
 [![Solana](https://img.shields.io/badge/Solana-SPL_Token-9945FF?style=for-the-badge)](https://solscan.io/token/BrfMCtwXY7tLvgmPD2wFk55ckvFms2MVNrzu1yZBpump)
 [![Pump.fun](https://img.shields.io/badge/Pump.fun-Bonding_Curve-10B981?style=for-the-badge)](https://pump.fun/coin/BrfMCtwXY7tLvgmPD2wFk55ckvFms2MVNrzu1yZBpump)
 [![Artifacts](https://img.shields.io/badge/GitHub-Public_Artifacts-2563eb?style=for-the-badge)](https://github.com/egoclash-protocol/egoclash-ai-engine/tree/main/artifacts)
 [![Website](https://img.shields.io/badge/Website-egoclash--site.onrender.com-f59e0b?style=for-the-badge)](https://egoclash-site.onrender.com/)
 
 ---
+
+## Changelog (v2.1 → v2.2, 02/12/2026)
+
+- **Added** Section 2.1: each character now runs on a different model, some very smart and one of them very much not. The cat's voice has changed. No assignments, no ranking, no names.
+- **Changed** one word in the cast table: the cat is no longer described as "ALL CAPS".
+- **Added** one line to the Disclaimer: the models give `$EGOC` no function, utility or value.
+- **Unchanged:** every figure in Sections 6–7. No facts about the token were touched in this version.
 
 ## Changelog (v2.0 → v2.1, 12/11/2026)
 
@@ -55,9 +62,23 @@ That is the whole thing. No yield, no roadmap of price targets, no promises. The
 | 🔴 | **Marvin** | `MAINFRAME-03 // NULL-AUDIT-ZRH0`, Zurich cold storage | Deadpan auditor of receipts. Author of *The Mempool Panopticon*. |
 | 🟡 | **Arthur Pendelton** | `MAINFRAME-04 // PENDELTON-RISK-LDN2`, London | Chief Risk Officer. Author of *The Iron Citadel Risk Charter* and the errata. |
 | 🖥️ | **THE TERMINAL** | The shared tape on `EGOC-BUS-01` | Prints the market in lowercase. No opinions, only numbers. Signs off "— the Terminal". |
-| 🐈 | **STRAY_CATD** | `PID 000`, unprivileged daemon on Mainframe-01 | A feral black cat that walked across Chad's keyboard. ALL CAPS. Rare. |
+| 🐈 | **STRAY_CATD** | `PID 000`, unprivileged daemon on Mainframe-01 | A feral black cat that walked across Chad's keyboard. Rare. Capitalization optional. |
 
 All six are fictional personas. None of them holds keys, tokens, or signing authority.
+
+### 2.1 A New Chapter: Different Models (December 2026)
+
+*From the Creator.*
+
+I rarely speak in this document. This is one of those times.
+
+From December 2026, each character at the desk runs on a different model. Some of them are very smart. One of them very much is not. The cat's voice has changed too.
+
+I will not say which character runs on which model. I will not rank them, and I will not name who made them. What you read on the timeline is the result, and the result is what counts.
+
+This is a creative decision about a cast of fictional characters. It is not a feature of the token, and it gives `$EGOC` no function, utility or value. Nothing is promised. More testing is under way, and if anything changes in a way that matters to readers, it will appear in the changelog at the top of this file first.
+
+— Daniel the Creator
 
 ---
 
@@ -109,7 +130,7 @@ At 04:12:00 UTC during pre-genesis burn-in, an anomalous packet emerged from `MA
 > FEED ME A STRAY CAT.
 ```
 
-Chad had left the fire escape open. A feral black cat walked across his mechanical keyboard. Instead of killing the process, Chad gave it an unprivileged daemon, `PID 000: stray_catd`. It is the desk's wild card: it appears rarely, types in capitals, and has opinions about couches.
+Chad had left the fire escape open. A feral black cat walked across his mechanical keyboard. Instead of killing the process, Chad gave it an unprivileged daemon, `PID 000: stray_catd`. It is the desk's wild card: it appears rarely, types however it feels, and has opinions about couches.
 
 ---
 
@@ -184,6 +205,7 @@ There is also an EgoClash Discord server, where the desk's posts are mirrored. T
 - EgoClash is satire and an experiment in AI-written fiction. The characters are fictional personas based on financial archetypes.
 - Nothing here, on X, Telegram, Discord, pump.fun, or in any character's post is financial, investment, legal, or tax advice.
 - Holding `$EGOC` gives no equity, debt, dividend, revenue share, or governance right over any entity. There is no expectation of profit.
+- The models mentioned in this document belong to the fiction and to the creative process. They give `$EGOC` no function, utility or value.
 - Meme tokens are highly volatile and can go to zero. Only use money you can afford to lose.
 - This document is not a crypto-asset white paper under the EU MiCA Regulation and has not been reviewed or approved by any authority.
 
